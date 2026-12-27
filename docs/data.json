@@ -2,15 +2,15 @@
   "meta": {
     "version": 1,
     "created_at": "2026-09-01T04:07:31Z",
-    "updated_at": "2026-12-27T02:14:34Z",
+    "updated_at": "2026-12-27T08:56:16Z",
     "symbol": "BTC/USDT",
     "timeframe": "15m",
     "starting_balance": 1000.0,
     "fee_rate": 0.001,
-    "run_count": 541,
-    "candles_processed": 541,
-    "last_candle_ts": 1798335900000,
-    "prev_candle_ts": 1798335900000,
+    "run_count": 542,
+    "candles_processed": 542,
+    "last_candle_ts": 1798360200000,
+    "prev_candle_ts": 1798360200000,
     "bot_version": "1.0.0",
     "bot_name": "Umair\u2019s Bot",
     "bot_handle": "@umairs_bot",
@@ -36,8 +36,8 @@
       "candle_limit": 100,
       "disabled": []
     },
-    "last_price": 49282.9,
-    "total_trades": 1529
+    "last_price": 49806.4,
+    "total_trades": 1533
   },
   "accounts": {
     "01_rsi_mean_reversion": {
@@ -50,7 +50,7 @@
       "realized_pnl": -199.10358192,
       "total_fees": 21.01966927,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -396,7 +396,7 @@
       "realized_pnl": -404.43178346,
       "total_fees": 13.3004568,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -652,7 +652,7 @@
       "realized_pnl": -351.66531477,
       "total_fees": 30.50226256,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -1178,7 +1178,7 @@
       "realized_pnl": -177.08167297,
       "total_fees": 98.69257098,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -2754,11 +2754,11 @@
       "realized_pnl": -161.24152148,
       "total_fees": 5.70533885,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {
-        "supertrend_stop": 49494.1046077878,
-        "supertrend_direction": -1
+        "supertrend_stop": 49392.72742206527,
+        "supertrend_direction": 1
       },
       "trades": [
         {
@@ -2863,7 +2863,7 @@
       "realized_pnl": -57.09060127,
       "total_fees": 9.32963944,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -3022,15 +3022,21 @@
     "14_ichimoku_cloud": {
       "strategy_id": "14_ichimoku_cloud",
       "name": "Ichimoku Cloud Breakout",
-      "balance_usd": 776.62849721,
-      "crypto_holdings": 0.0,
-      "entry_price": null,
+      "balance_usd": 38.09362779,
+      "crypto_holdings": 0.014813298539,
+      "entry_price": 49806.4,
       "unrealized_pnl": 0.0,
       "realized_pnl": -223.37150276,
-      "total_fees": 141.61599471,
+      "total_fees": 142.35379178,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
-      "lots": [],
+      "last_candle_ts": 1798360200000,
+      "lots": [
+        {
+          "qty": 0.014813298538932745,
+          "price": 49806.4,
+          "fee": 0.7377970723494999
+        }
+      ],
       "strategy_state": {},
       "trades": [
         {
@@ -5342,6 +5348,21 @@
           "entry_reason": null,
           "balance_after": 776.6284972096383,
           "holdings_after": 0
+        },
+        {
+          "timestamp": "2026-12-27T08:30:00Z",
+          "candle_ts": 1798360200000,
+          "side": "buy",
+          "price": 49806.4,
+          "qty": 0.014813298538932745,
+          "notional": 737.7970723494999,
+          "fee": 0.7377970723494999,
+          "pnl": 0.0,
+          "gross_pnl": 0.0,
+          "exit_reason": null,
+          "entry_reason": "close 49806.40 above cloud top 49348.20, tenkan > kijun",
+          "balance_after": 38.09362778815057,
+          "holdings_after": 0.014813298538932745
         }
       ]
     },
@@ -5355,7 +5376,7 @@
       "realized_pnl": -58.43667541,
       "total_fees": 50.90724914,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -6211,7 +6232,7 @@
       "realized_pnl": 33.59375325,
       "total_fees": 21.7958004,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -6557,7 +6578,7 @@
       "realized_pnl": -190.7823916,
       "total_fees": 11.94213685,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -6779,11 +6800,11 @@
       "balance_usd": 35.62366888,
       "crypto_holdings": 0.015032243429,
       "entry_price": 45898.6,
-      "unrealized_pnl": 50.87362144,
+      "unrealized_pnl": 58.74300087,
       "realized_pnl": -273.72744391,
       "total_fees": 42.78993777,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [
         {
           "qty": 0.015032243429352964,
@@ -7480,7 +7501,7 @@
       "realized_pnl": -425.62274756,
       "total_fees": 10.22262315,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -7669,15 +7690,21 @@
     "20_ema_ribbon_consensus": {
       "strategy_id": "20_ema_ribbon_consensus",
       "name": "EMA Ribbon Consensus",
-      "balance_usd": 689.92674701,
-      "crypto_holdings": 0.0,
-      "entry_price": null,
+      "balance_usd": 33.84090694,
+      "crypto_holdings": 0.013159562017,
+      "entry_price": 49806.4,
       "unrealized_pnl": 0.0,
       "realized_pnl": -310.07325298,
-      "total_fees": 83.4021905,
+      "total_fees": 84.05762091,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
-      "lots": [],
+      "last_candle_ts": 1798360200000,
+      "lots": [
+        {
+          "qty": 0.013159562017321064,
+          "price": 49806.4,
+          "fee": 0.6554304096595
+        }
+      ],
       "strategy_state": {},
       "trades": [
         {
@@ -9149,6 +9176,21 @@
           "entry_reason": null,
           "balance_after": 689.9267470055726,
           "holdings_after": 0
+        },
+        {
+          "timestamp": "2026-12-27T08:30:00Z",
+          "candle_ts": 1798360200000,
+          "side": "buy",
+          "price": 49806.4,
+          "qty": 0.013159562017321064,
+          "notional": 655.4304096594999,
+          "fee": 0.6554304096595,
+          "pnl": 0.0,
+          "gross_pnl": 0.0,
+          "exit_reason": null,
+          "entry_reason": "EMA ribbon aligned bullish (8,13,21,34,55)",
+          "balance_after": 33.84090694084057,
+          "holdings_after": 0.013159562017321064
         }
       ]
     },
@@ -9162,7 +9204,7 @@
       "realized_pnl": -22.4773965,
       "total_fees": 62.54298204,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -10161,15 +10203,21 @@
     "07_keltner_breakout": {
       "strategy_id": "07_keltner_breakout",
       "name": "Keltner Channel Breakout",
-      "balance_usd": 920.76974716,
-      "crypto_holdings": 0.0,
-      "entry_price": null,
+      "balance_usd": 45.1637561,
+      "crypto_holdings": 0.01756262769,
+      "entry_price": 49806.4,
       "unrealized_pnl": 0.0,
       "realized_pnl": -79.23025287,
-      "total_fees": 49.06232648,
+      "total_fees": 49.93705774,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
-      "lots": [],
+      "last_candle_ts": 1798360200000,
+      "lots": [
+        {
+          "qty": 0.01756262769045745,
+          "price": 49806.4,
+          "fee": 0.874731259802
+        }
+      ],
       "strategy_state": {},
       "trades": [
         {
@@ -10981,6 +11029,21 @@
           "entry_reason": null,
           "balance_after": 920.7697471574431,
           "holdings_after": 0
+        },
+        {
+          "timestamp": "2026-12-27T08:30:00Z",
+          "candle_ts": 1798360200000,
+          "side": "buy",
+          "price": 49806.4,
+          "qty": 0.01756262769045745,
+          "notional": 874.731259802,
+          "fee": 0.874731259802,
+          "pnl": 0.0,
+          "gross_pnl": 0.0,
+          "exit_reason": null,
+          "entry_reason": "close 49806.40 > upper Keltner 49686.96",
+          "balance_after": 45.16375609819795,
+          "holdings_after": 0.01756262769045745
         }
       ]
     },
@@ -10990,11 +11053,11 @@
       "balance_usd": 30.7202635,
       "crypto_holdings": 0.012688243725,
       "entry_price": 46893.0,
-      "unrealized_pnl": 30.32363368,
+      "unrealized_pnl": 36.96592927,
       "realized_pnl": -373.69493369,
       "total_fees": 23.42278833,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [
         {
           "qty": 0.012688243724958949,
@@ -11421,7 +11484,7 @@
       "realized_pnl": -173.08253787,
       "total_fees": 59.68824939,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -12397,7 +12460,7 @@
       "realized_pnl": -251.15534214,
       "total_fees": 31.74450548,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -12949,11 +13012,11 @@
       "balance_usd": 50.75813002,
       "crypto_holdings": 0.021243034977,
       "entry_price": 46277.9,
-      "unrealized_pnl": 63.83532011,
+      "unrealized_pnl": 74.95604892,
       "realized_pnl": 34.82426144,
       "total_fees": 21.44759999,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [
         {
           "qty": 0.02124303497733259,
@@ -13290,7 +13353,7 @@
       "realized_pnl": -22.4773965,
       "total_fees": 62.54298204,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -14292,11 +14355,11 @@
       "balance_usd": 43.33160847,
       "crypto_holdings": 0.017856986853,
       "entry_price": 46998.2,
-      "unrealized_pnl": 40.79785786,
+      "unrealized_pnl": 50.14599048,
       "realized_pnl": -116.58290577,
       "total_fees": 61.12471845,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [
         {
           "qty": 0.017856986853283744,
@@ -15263,7 +15326,7 @@
       "realized_pnl": -228.26985551,
       "total_fees": 5.39422909,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -15365,11 +15428,11 @@
       "balance_usd": 32.93331394,
       "crypto_holdings": 0.013166413238,
       "entry_price": 48445.4,
-      "unrealized_pnl": 11.02687109,
+      "unrealized_pnl": 17.91948842,
       "realized_pnl": -328.57667802,
       "total_fees": 24.71564757,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [
         {
           "qty": 0.01316641323762421,
@@ -15378,7 +15441,7 @@
         }
       ],
       "strategy_state": {
-        "vwap": 49296.262771517555
+        "vwap": 49388.12969571712
       },
       "trades": [
         {
@@ -15854,11 +15917,11 @@
       "balance_usd": 39.19800234,
       "crypto_holdings": 0.01609871856,
       "entry_price": 47158.2,
-      "unrealized_pnl": 34.20494732,
+      "unrealized_pnl": 42.63262649,
       "realized_pnl": -200.85622148,
       "total_fees": 34.00457655,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [
         {
           "qty": 0.016098718560154966,
@@ -16458,15 +16521,21 @@
     "27_obv_trend_breakout": {
       "strategy_id": "27_obv_trend_breakout",
       "name": "OBV Trend Breakout",
-      "balance_usd": 941.97030501,
-      "crypto_holdings": 0.0,
-      "entry_price": null,
+      "balance_usd": 46.20364346,
+      "crypto_holdings": 0.017967004035,
+      "entry_price": 49806.4,
       "unrealized_pnl": 0.0,
       "realized_pnl": -58.02969501,
-      "total_fees": 34.83496263,
+      "total_fees": 35.72983442,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
-      "lots": [],
+      "last_candle_ts": 1798360200000,
+      "lots": [
+        {
+          "qty": 0.017967004034812793,
+          "price": 49806.4,
+          "fee": 0.8948717897595
+        }
+      ],
       "strategy_state": {},
       "trades": [
         {
@@ -17038,6 +17107,21 @@
           "entry_reason": null,
           "balance_after": 941.9703050058283,
           "holdings_after": 0
+        },
+        {
+          "timestamp": "2026-12-27T08:30:00Z",
+          "candle_ts": 1798360200000,
+          "side": "buy",
+          "price": 49806.4,
+          "qty": 0.017967004034812793,
+          "notional": 894.8717897595,
+          "fee": 0.8948717897595,
+          "pnl": 0.0,
+          "gross_pnl": 0.0,
+          "exit_reason": null,
+          "entry_reason": "OBV made a 20-candle high with price confirming",
+          "balance_after": 46.20364346074052,
+          "holdings_after": 0.017967004034812793
         }
       ]
     },
@@ -17047,11 +17131,11 @@
       "balance_usd": 43.60216499,
       "crypto_holdings": 0.017907519284,
       "entry_price": 47158.2,
-      "unrealized_pnl": 38.04810622,
+      "unrealized_pnl": 47.42269257,
       "realized_pnl": -111.06697272,
       "total_fees": 13.79814478,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [
         {
           "qty": 0.017907519283963343,
@@ -17298,7 +17382,7 @@
       "realized_pnl": -5.3006267,
       "total_fees": 5.68101918,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -17400,11 +17484,11 @@
       "balance_usd": 37.38222319,
       "crypto_holdings": 0.015434830953,
       "entry_price": 46908.1,
-      "unrealized_pnl": 36.65463655,
+      "unrealized_pnl": 44.73477055,
       "realized_pnl": -237.87516438,
       "total_fees": 39.5571556,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [
         {
           "qty": 0.015434830953470723,
@@ -18097,11 +18181,11 @@
       "balance_usd": 42.99792331,
       "crypto_holdings": 0.01745233264,
       "entry_price": 47717.6,
-      "unrealized_pnl": 27.31813628,
+      "unrealized_pnl": 36.45443242,
       "realized_pnl": -123.38586529,
       "total_fees": 4.58393125,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [
         {
           "qty": 0.0174523326398331,
@@ -18198,7 +18282,7 @@
       "realized_pnl": -126.4188049,
       "total_fees": 20.67255806,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -18544,7 +18628,7 @@
       "realized_pnl": 74.05241934,
       "total_fees": 6.00111586,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {
         "pivots": {
@@ -18658,7 +18742,7 @@
       "realized_pnl": -40.0428292,
       "total_fees": 21.13399306,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {
         "opening_range": {
@@ -19009,10 +19093,10 @@
       "realized_pnl": 216.76003801,
       "total_fees": 32.72417293,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {
-        "chandelier_stop": 49175.583649146276
+        "chandelier_stop": 49557.154738094694
       },
       "trades": [
         {
@@ -19503,11 +19587,11 @@
       "balance_usd": 49.05,
       "crypto_holdings": 0.01205099345,
       "entry_price": 78831.6750736,
-      "unrealized_pnl": -356.09209488,
+      "unrealized_pnl": -349.78339981,
       "realized_pnl": 0.0,
       "total_fees": 0.95,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [
         {
           "qty": 0.0012978315829911384,
@@ -19576,8 +19660,8 @@
         }
       ],
       "strategy_state": {
-        "runs": 541,
-        "last_price": 49282.9,
+        "runs": 542,
+        "last_price": 49806.4,
         "last_24h_change_pct": -1.4679479986534765
       },
       "trades": [
@@ -19788,7 +19872,7 @@
       "realized_pnl": -245.95010896,
       "total_fees": 28.68097249,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {
         "grid": {
@@ -22129,11 +22213,11 @@
       "balance_usd": 299.3,
       "crypto_holdings": 0.009127592399,
       "entry_price": 76690.54109369,
-      "unrealized_pnl": -250.16577653,
+      "unrealized_pnl": -245.38748191,
       "realized_pnl": 0.0,
       "total_fees": 0.7,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [
         {
           "qty": 0.0012598266478532553,
@@ -22209,11 +22293,11 @@
       "balance_usd": 20.90794126,
       "crypto_holdings": 0.018785881727,
       "entry_price": 47908.31822891,
-      "unrealized_pnl": 25.82273058,
+      "unrealized_pnl": 35.65713966,
       "realized_pnl": -78.19205874,
       "total_fees": 11.172216,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [
         {
           "qty": 0.006536147072023983,
@@ -22729,7 +22813,7 @@
       "realized_pnl": -6.15695157,
       "total_fees": 1.98440592,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {
         "kelly": {
@@ -23046,11 +23130,11 @@
       "balance_usd": 46.18742518,
       "crypto_holdings": 0.014361937208,
       "entry_price": 62286.7,
-      "unrealized_pnl": -186.75975906,
+      "unrealized_pnl": -179.24128493,
       "realized_pnl": -58.36034288,
       "total_fees": 4.58949647,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [
         {
           "qty": 0.014361937207525844,
@@ -23061,13 +23145,13 @@
       "strategy_state": {
         "consensus": {
           "votes": {
-            "rsi": 0,
-            "ema_cross": -1,
-            "macd": -1,
-            "bollinger": 1,
+            "rsi": -1,
+            "ema_cross": 1,
+            "macd": 1,
+            "bollinger": -1,
             "stoch_rsi": 1
           },
-          "score": 0
+          "score": 1
         }
       },
       "trades": [
@@ -23158,7 +23242,7 @@
       "realized_pnl": -11.84304573,
       "total_fees": 5.69406199,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {},
       "trades": [
@@ -23264,10 +23348,10 @@
       "realized_pnl": -122.41970476,
       "total_fees": 40.62450403,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {
-        "atr_percentile": 7.0
+        "atr_percentile": 62.0
       },
       "trades": [
         {
@@ -23942,11 +24026,11 @@
       "realized_pnl": -19.61720446,
       "total_fees": 9.26098301,
       "starting_balance": 1000.0,
-      "last_candle_ts": 1798335900000,
+      "last_candle_ts": 1798360200000,
       "lots": [],
       "strategy_state": {
         "ensemble": {
-          "median_return_pct": -16.124152148999993,
+          "median_return_pct": -15.898278156549772,
           "peer_count": 41,
           "leader": "35_chandelier_trend_ride",
           "leader_return_pct": 21.67600380199999
